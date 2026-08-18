@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DANTE COCO PTY LTD - Australian Purity, Global Health</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.8;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ================= 头部导航 ================= */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo { font-size: 24px; font-weight: bold; letter-spacing: 1px; }
+.logo span:first-child { color: #047857; }
+.logo span:last-child { color: #f59e0b; }
+
+.nav-menu { display: flex; list-style: none; gap: 35px; }
+.nav-menu a {
+  font-size: 15px; font-weight: 500; color: #374151; transition: color 0.3s;
+}
+.nav-menu a:hover { color: #059669; }
+
+/* ================= 横幅 ================= */
+.hero {
+  height: 75vh;
+  background: linear-gradient(rgba(6, 95, 70, 0.7), rgba(6, 95, 70, 0.7)),
+    url('https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=1920') center/cover no-repeat;
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; color: #ffffff; padding: 0 20px;
+}
+.hero h1 { font-size: 42px; margin-bottom: 20px; font-weight: 700; }
+.hero p { font-size: 18px; max-width: 700px; margin-bottom: 40px; opacity: 0.92; }
+.btn {
+  background-color: #f59e0b; color: #ffffff; padding: 14px 32px;
+  border-radius: 30px; font-weight: 600; font-size: 16px; transition: background-color 0.3s, transform 0.2s;
+}
+.btn:hover { background-color: #d97706; transform: translateY(-2px); }
+
+/* ================= 通用区块 ================= */
+.section { padding: 70px 5%; max-width: 1200px; margin: 0 auto; }
+.section-title { text-align: center; font-size: 30px; margin-bottom: 10px; color: #047857; font-weight: 700; }
+.section-subtitle { text-align: center; font-size: 15px; color: #6ee7b7; margin-bottom: 50px; }
+
+/* ================= 双语段落 ================= */
+.bi-text { margin-bottom: 16px; }
+.bi-text .en { color: #047857; font-weight: 600; font-size: 15px; }
+.bi-text .zh { color: #4b5563; font-size: 14px; margin-top: 3px; line-height: 1.7; }
+
+/* ================= 关于我们 ================= */
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.about-text {
+  background: #f0fdf4; padding: 40px; border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(5,150,105,0.06);
+}
+.about-img {
+  width: 100%; height: 380px; object-fit: cover; border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(5,150,105,0.12);
+}
+
+/* ================= 核心优势 ================= */
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.feature-card {
+  background: #fff; padding: 36px 28px; border-radius: 14px; text-align: center;
+  box-shadow: 0 2px 16px rgba(5,150,105,0.06); transition: transform 0.25s;
+  border-top: 3px solid #10b981;
+}
+.feature-card:hover { transform: translateY(-5px); }
+.feature-icon { font-size: 40px; margin-bottom: 14px; }
+.feature-card h3 { font-size: 16px; margin-bottom: 10px; color: #047857; }
+.feature-card .zh { font-size: 13px; color: #9ca3af; margin-top: 4px; }
+
+/* ================= 产品展示 ================= */
+.products-img {
+  width: 100%; max-height: 420px; object-fit: cover; border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(5,150,105,0.12);
+}
+
+/* ================= 合规声明 ================= */
+.compliance-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.compliance-card {
+  background: #f0fdf4; padding: 30px; border-radius: 14px;
+  box-shadow: 0 2px 16px rgba(5,150,105,0.06); border-left: 4px solid #10b981;
+}
+.compliance-card h4 { color: #047857; margin-bottom: 14px; font-size: 16px; }
+.compliance-card ul { padding-left: 16px; }
+.compliance-card li { font-size: 14px; color: #374151; margin-bottom: 10px; line-height: 1.7; }
+.compliance-card li .zh { color: #9ca3af; font-size: 13px; display: block; margin-top: 2px; }
+
+/* ================= 联系我们 ================= */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+.contact-item { display: flex; align-items: flex-start; margin-bottom: 26px; }
+.contact-icon { font-size: 22px; margin-right: 16px; color: #10b981; }
+.contact-item strong { display: block; color: #047857; font-size: 14px; margin-bottom: 3px; }
+.contact-item .zh { color: #9ca3af; font-size: 13px; }
+.contact-item .val { color: #1f2937; font-size: 14px; margin-top: 3px; }
+
+/* ================= 页脚 ================= */
+.footer {
+  background: #ecfdf5; color: #6b7280; text-align: center; padding: 28px; font-size: 13px; border-top: 1px solid #d1fae5;
+}
+
+/* ================= 响应式 ================= */
+@media (max-width: 768px) {
+  .nav-menu { display: none; }
+  .hero h1 { font-size: 28px; }
+  .hero p { font-size: 16px; }
+  .about-grid, .features, .contact-grid, .compliance-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 头部导航 -->
+<header class="header">
+  <div class="logo"><span>DANTE</span> <span>COCO</span></div>
+  <ul class="nav-menu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#compliance">Compliance</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</header>
+
+<!-- 横幅 -->
+<section class="hero" id="home">
+  <h1>Australian Health Supplements · Connecting China &amp; AU<br><span style="font-size:28px;font-weight:400;">澳洲健康补剂 · 连接中澳</span></h1>
+  <p>Professional Import Trading · Trusted Quality &nbsp;|&nbsp; 专业进口贸易 · 品质值得信赖</p>
+  <a href="#contact" class="btn">Get in Touch / 联系我们</a>
+</section>
+
+<!-- 关于我们 -->
+<section class="section" id="about">
+  <h2 class="section-title">About Us / 关于我们</h2>
+  <p class="section-subtitle">Established in 2006, nearly 20 years in China-AU health trade &nbsp;|&nbsp; 始于2006年，深耕中澳健康贸易近20年</p>
+  <div class="about-grid">
+    <div class="about-text">
+      <div class="bi-text">
+        <div class="en">DANTE COCO PTY LTD was established in October 2006, headquartered in Australia. We are a professional trading company specializing in health supplement import and export. We are committed to bringing premium Australian health products to the Chinese market, delivering pure, safe, and effective supplements to Chinese consumers.</div>
+        <div class="zh">DANTE COCO PTY LTD 成立于2006年10月，总部位于澳大利亚，是一家专注于健康补剂进出口贸易的专业公司。我们致力于将澳洲优质的健康产品引入中国市场，为中国消费者带来纯净、安全、高效的澳洲健康补剂。</div>
+      </div>
+      <div class="bi-text">
+        <div class="en">With years of industry experience and a stable supply chain, we have established long-term partnerships with many well-known Australian health brands, ensuring every product undergoes strict selection and quality control.</div>
+        <div class="zh">凭借多年行业经验和稳定的供应链体系，我们与澳洲多家知名健康品牌建立了长期合作关系，确保每一款产品都经过严格筛选和质量把控。</div>
+      </div>
+      <div class="bi-text">
+        <div class="en">Our mission is to build a bridge for China-Australia health trade, bringing premium Australian healthy living to more Chinese families.</div>
+        <div class="zh">我们的使命是搭建中澳健康贸易桥梁，让更多中国家庭享受澳洲优质健康生活。</div>
+      </div>
+    </div>
+    <svg class="about-img" viewBox="0 0 400 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="ag" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#d1fae5"/><stop offset="100%" style="stop-color:#ecfdf5"/></linearGradient></defs>
+      <rect fill="url(#ag)" width="400" height="380" rx="14"/>
+      <text x="200" y="170" text-anchor="middle" font-size="60">🏢</text>
+      <text x="200" y="220" text-anchor="middle" fill="#047857" font-size="14" font-weight="bold">DANTE COCO PTY LTD</text>
+      <text x="200" y="245" text-anchor="middle" fill="#9ca3af" font-size="12">Est. 2006 · Australia</text>
+    </svg>
+  </div>
+</section>
+
+<!-- 核心优势 -->
+<section class="section" id="why" style="background:#fafffe;">
+  <h2 class="section-title">Our Advantages / 核心优势</h2>
+  <p class="section-subtitle">Why Choose DANTE COCO &nbsp;|&nbsp; 为什么选择 DANTE COCO</p>
+  <div class="features">
+    <div class="feature-card">
+      <div class="feature-icon">🇦🇺</div>
+      <div class="en" style="color:#047857;font-weight:600;font-size:15px;">Direct Sourcing AU</div>
+      <div class="zh">澳洲直采</div>
+      <p style="font-size:14px;color:#374151;margin-top:12px;">All products are directly sourced from Australian brands or authorized distributors, ensuring authenticity and traceability.</p>
+      <p style="font-size:13px;color:#9ca3af;margin-top:4px;">所有产品均从澳洲本土品牌方或授权经销商直接采购，确保正品溯源。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🛡️</div>
+      <div class="en" style="color:#047857;font-weight:600;font-size:15px;">Strict Quality Control</div>
+      <div class="zh">品质严控</div>
+      <p style="font-size:14px;color:#374151;margin-top:12px;">Every batch undergoes strict quality inspection, complying with Australian TGA standards and Chinese customs import requirements.</p>
+      <p style="font-size:13px;color:#9ca3af;margin-top:4px;">每批次产品均经过严格质检，符合澳洲TGA标准及中国海关进口要求。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🚚</div>
+      <div class="en" style="color:#047857;font-weight:600;font-size:15px;">Efficient Logistics</div>
+      <div class="zh">高效物流</div>
+      <p style="font-size:14px;color:#374151;margin-top:12px;">Mature cross-border logistics system, providing stable and fast shipping solutions to ensure safe delivery.</p>
+      <p style="font-size:13px;color:#9ca3af;margin-top:4px;">成熟的跨境物流体系，提供稳定、快捷的运输方案，确保货物安全抵达。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 产品展示 -->
+<section class="section" id="products">
+  <h2 class="section-title">Our Products / 产品展示</h2>
+  <p class="section-subtitle">Premium Australian Health Supplements &nbsp;|&nbsp; 精选澳洲优质健康补剂</p>
+  <svg class="products-img" viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="pg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#ecfdf5"/><stop offset="100%" style="stop-color:#f0fdf8"/></linearGradient></defs>
+    <rect fill="url(#pg)" width="800" height="420" rx="14"/>
+    <text x="400" y="185" text-anchor="middle" font-size="70">💊 🧴 🫙 💊 🧪</text>
+    <text x="400" y="245" text-anchor="middle" fill="#047857" font-size="16" font-weight="bold">Premium Australian Health Supplements</text>
+    <text x="400" y="275" text-anchor="middle" fill="#9ca3af" font-size="13">Vitamins · Minerals · Herbal · Fish Oil · Probiotics</text>
+  </svg>
+</section>
+
+<!-- 合规声明 -->
+<section class="section" id="compliance" style="background:#fafffe;">
+  <h2 class="section-title">Compliance Statement / 合规声明</h2>
+  <p class="section-subtitle">Strictly complying with regulations of both China and Australia &nbsp;|&nbsp; 严格遵守中澳两国法律法规，合规经营</p>
+  <div class="compliance-grid">
+    <div class="compliance-card">
+      <h4>🇦🇺 Australian Compliance / 澳洲合规</h4>
+      <ul>
+        <li>All products sourced from TGA-registered Australian brands<br><span class="zh">所有产品采购自澳洲TGA（治疗商品管理局）注册品牌</span></li>
+        <li>All suppliers hold valid Australian business licenses<br><span class="zh">供应商均持有澳洲合法经营资质</span></li>
+        <li>Strict compliance with Australian Therapeutic Goods Act<br><span class="zh">严格遵守澳洲《治疗商品法》相关规定</span></li>
+      </ul>
+    </div>
+    <div class="compliance-card">
+      <h4>🇨🇳 China Import Compliance / 中国进口合规</h4>
+      <ul>
+        <li>Prioritize products from GACC-registered overseas manufacturers<br><span class="zh">优先选择已完成GACC在华注册的境外生产企业产品</span></li>
+        <li>Cross-border e-commerce products strictly follow customs positive list<br><span class="zh">跨境电商标品严格遵守海关正面清单管理</span></li>
+        <li>All imports are truthfully declared, no exaggerated or false claims<br><span class="zh">所有进口产品如实申报，不夸大、不虚假宣传</span></li>
+      </ul>
+    </div>
+    <div class="compliance-card">
+      <h4>📋 Product Responsibility / 产品责任</h4>
+      <ul>
+        <li>All products are for health supplement purposes only, not for disease prevention or treatment<br><span class="zh">所有产品仅供健康补充用途，不用于疾病预防或治疗</span></li>
+        <li>Labels and promotional content comply with Chinese Advertising Law<br><span class="zh">标签及宣传内容符合中国《广告法》要求</span></li>
+        <li>Complete product traceability system ensuring full traceability<br><span class="zh">建立完整的产品溯源体系，确保全程可追溯</span></li>
+      </ul>
+    </div>
+    <div class="compliance-card">
+      <h4>🤝 Business Integrity / 商业诚信</h4>
+      <ul>
+        <li>DANTE COCO PTY LTD is a legally registered Australian company<br><span class="zh">DANTE COCO PTY LTD 为澳洲合法注册企业</span></li>
+        <li>Formal trade contracts with all partners, protecting mutual interests<br><span class="zh">与合作伙伴签订正规贸易合同，保障双方权益</span></li>
+        <li>Continuously monitor China-AU trade policy changes, adjust compliance strategies accordingly<br><span class="zh">持续关注中澳贸易政策变化，及时调整合规策略</span></li>
+      </ul>
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:28px;font-size:13px;color:#9ca3af;">Last updated: August 2026 &nbsp;|&nbsp; 本声明最后更新：2026年8月</p>
+</section>
+
+<!-- 联系我们 -->
+<section class="section" id="contact">
+  <h2 class="section-title">Contact Us / 联系我们</h2>
+  <p class="section-subtitle">Looking forward to cooperating with you &nbsp;|&nbsp; 期待与您合作</p>
+  <div class="contact-grid">
+    <div>
+      <div class="contact-item">
+        <span class="contact-icon">🏢</span>
+        <div>
+          <strong>Company Name / 公司名称</strong>
+          <div class="val">DANTE COCO PTY LTD</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📅</span>
+        <div>
+          <strong>Established / 成立时间</strong>
+          <div class="val">October 2006 &nbsp;/&nbsp; 2006年10月</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📧</span>
+        <div>
+          <strong>Email</strong>
+          <div class="val">mao yeah@hotmail.com</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📱</span>
+        <div>
+          <strong>Phone / 电话</strong>
+          <div class="val">0493 072 588</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="contact-item">
+        <span class="contact-icon">📍</span>
+        <div>
+          <strong>Headquarters / 总部地址</strong>
+          <div class="val">Australia &nbsp;/&nbsp; 澳大利亚</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">🌏</span>
+        <div>
+          <strong>Target Market / 主营市场</strong>
+          <div class="val">China / Australia &nbsp;/&nbsp; 中国 / 澳大利亚</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">📦</span>
+        <div>
+          <strong>Main Products / 主营产品</strong>
+          <div class="val">Health supplements, vitamins, dietary supplements<br><span class="zh" style="font-size:13px;">健康补剂、保健品、膳食补充剂</span></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <span class="contact-icon">💼</span>
+        <div>
+          <strong>Business Scope / 业务范围</strong>
+          <div class="val">Import trading, brand agency, cross-border supply chain<br><span class="zh" style="font-size:13px;">进口贸易、品牌代理、跨境供应链</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer class="footer">
+  <p>&copy; 2006-2026 DANTE COCO PTY LTD. All rights reserved. &nbsp;|&nbsp; 保留所有权利</p>
+</footer>
+
+</body>
+</html>
